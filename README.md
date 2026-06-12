@@ -1,4 +1,4 @@
-<img width="2183" height="1299" alt="image" src="https://github.com/user-attachments/assets/94cd9f83-018d-4838-b3f4-794ec8b7aea8" />
+![电商全链路分析看板](tableau/电商全链路分析看板.png)
 # 京东用户行为数据分析项目
 基于京东平台75万+条真实用户行为数据的全链路分析，挖掘用户行为规律、商品销售特征与高价值用户群体，为电商平台精细化运营提供可落地的数据支撑。
 
